@@ -1,0 +1,19 @@
+# ------------------------------------------------------------
+# 依赖清单（本地开发 / ModelScope 创空间通用）
+# 本地安装：pip install -r requirements.txt --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple
+#
+# 说明：
+# - 模型权重不进 git，首次启动由 app.py 自动从 ModelScope 下载（回落 hf-mirror）
+# - 向量库不进 git，首次启动自动执行 scripts/ingest.py 建库
+# - torch 不锁版本：交给 sentence-transformers 与云端基础镜像解析
+# ------------------------------------------------------------
+streamlit==1.67.0
+llama-index==0.14.26
+llama-index-core==0.14.26
+llama-index-embeddings-huggingface==0.9.0
+llama-index-llms-openai-like==0.9.0
+llama-index-vector-stores-chroma==0.7.0
+chromadb==1.5.9
+sentence-transformers>=3.0,<7
+python-dotenv==1.2.4
+openai>=1.30.0

@@ -1,0 +1,9 @@
+ms_deploy.json
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+models/
+chroma_db/
+chroma_db_*/

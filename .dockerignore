@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.venv
+venv
+__pycache__
+*.pyc
+models
+chroma_db
+chroma_db_*
+ms_deploy.json
